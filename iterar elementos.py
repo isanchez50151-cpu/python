@@ -44,8 +44,8 @@ print("La suma es:", suma)
 #contador = 0
 #for letra in palabra:
   #  if letra in "aeiou":
- #       contador += 1
-#print("Cantidad de vocales:", contador)
+ #       contador += 1a
+#print("Cantidad de vocales:", contador)aaaaaa
 
 contador = 0
 while contador > 5 :
